@@ -1,0 +1,10 @@
+.git
+Jenkinsfile
+Dockerfile
+docker-compose.yml
+theusers.sql
+selenium-tests
+test_output.txt
+test_exit.txt
+*.bak
+README.md
